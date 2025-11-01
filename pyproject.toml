@@ -1,0 +1,19 @@
+[project]
+name = "sistema-academico"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi[standard]>=0.120.4",
+    "pydantic>=2.12.3",
+]
+
+[dependency-groups]
+dev = [
+    "ipython>=9.6.0",
+    "ruff>=0.14.3",
+]
+
+[tool.ruff]
+lint.extend-select = ["I"]
