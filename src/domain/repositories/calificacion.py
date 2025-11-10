@@ -31,3 +31,16 @@ class CalificacionRepository(ABC):
     @abstractmethod
     def obtener_por_matricula(self, matricula_id: int) -> Optional[Calificacion]:
         pass
+
+    @abstractmethod
+    def obtener_cursos_aprobados(self, estudiante_id: int) -> List[int]:
+        """
+        Retorna una lista de IDs de cursos que el estudiante ha aprobado.
+
+        Args:
+            estudiante_id: ID del estudiante
+
+        Returns:
+            List[int]: Lista de IDs de cursos aprobados
+        """
+        pass
